@@ -1,16 +1,15 @@
 ---
-title: "On the Unstable Impact and Bias Propagation of Chain-of-Thought Reasoning in Large Language Models"
+title: "Does Thinking Help Fairness? Reasoning Tokens Resolve Some Biases but Create More"
 collection: publications
-category: preprints
+category: conferences
 permalink: /publication/2025-01-03-chain-of-thought-bias
-excerpt: 'This paper investigates the unstable impact and bias propagation mechanisms in chain-of-thought reasoning of large language models.'
-date: 2025-01-03
-authors: 'Pan, D., Germino, J., Ma, Y., Elizabeth, D., Chawla, N.'
-citation: 'Pan, D., Germino, J., Ma, Y., Elizabeth, D., Chawla, N. (2025). &quot;On the Unstable Impact and Bias Propagation of Chain-of-Thought Reasoning in Large Language Models.&quot; <i>Under review at Nature Machine Intelligence</i>.'
+excerpt: 'This paper shows that thinking in reasoning language models both resolves and creates counterfactual-fairness violations, with created flips outnumbering resolved ones.'
+date: 2026-11-01
+venue: 'Findings of the Association for Computational Linguistics: EMNLP 2026'
+authors: 'Pan, D., Germino, J., Ma, Y., Daly, E., Moniz, N., Hua, T., Chawla, N.'
+paperurl: 'https://arxiv.org/abs/2609.30768'
+citation: 'Pan, D., Germino, J., Ma, Y., Daly, E., Moniz, N., Hua, T., Chawla, N. (2026). &quot;Does Thinking Help Fairness? Reasoning Tokens Resolve Some Biases but Create More.&quot; <i>Findings of the Association for Computational Linguistics: EMNLP 2026</i>.'
 ---
 
 **Abstract:**
-This work examines the stability and bias propagation characteristics of chain-of-thought (CoT) reasoning in large language models. Chain-of-thought prompting has emerged as a powerful technique for improving the reasoning capabilities of LLMs, but its impact on model behavior and potential for bias amplification remains underexplored. Our research reveals that CoT reasoning can exhibit unstable behavior across different prompts and contexts, and may inadvertently propagate or amplify existing biases in model outputs. We provide a comprehensive analysis of these phenomena and discuss their implications for the responsible deployment of LLM-based reasoning systems.
-
-**Status:** Under review at Nature Machine Intelligence
-
+Thinking in reasoning language models (RLMs) has been subject to debate on whether it resolves or amplifies bias. Prior works have shown competing conclusions in both directions. Using a within-model thinking-vs.-non-thinking ablation across QwQ-32B, DeepSeek-R1-Distill-Qwen-32B, and Qwen3-32B on three high-stakes decision tasks (Adult, COMPAS, Credit), we show that thinking has an asymmetric dual effect on counterfactual fairness: it both resolves counterfactual flips produced by the non-thinking baseline and creates new flips at near-saturating model confidence. In all nine (model, dataset) combinations, the created flips outnumber the resolved flips by roughly 5×. To explain the effect, we treat the thinking trace itself as a measurable site of fairness change and study it through two dynamic instruments: 1) We propose Counterfactual Depth Probability Gap (CDPG) to track bias evolution along thinking depth, and observe that bias propagates and amplifies with thinking. 2) We also formulate Bias Transition Matrices (BTM) to show how predictions of counterfactual pairs change from non-thinking to thinking, and find that the asymmetric dual effect originates in the pair-state joint transition.

@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2025-01-02-fast-explanations-ijcai
 excerpt: 'This paper presents a policy gradient-based approach for generating fast explanations of machine learning models.'
-date: 2025-01-02
+date: 2025-08-01
 venue: 'Proceedings of the 34th International Joint Conference on Artificial Intelligence (IJCAI-25)'
 authors: 'Pan, D., Moniz, N., Chawla, N.'
 paperurl: 'https://www.ijcai.org/proceedings/2025/0054.pdf'

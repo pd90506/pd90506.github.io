@@ -7,38 +7,32 @@ redirect_from:
   - /about.html
 ---
 
-I am a Postdoctoral Research Associate at the Lucy Family Institute for Data & Society at the University of Notre Dame. My research specializes in Responsible AI, with a focus on integrating interpretability, safety, fairness, and robustness in both traditional machine learning and modern large language models. I aim to build transparent and accountable AI systems that advance trustworthy and responsible AI for real-world applications.
-
-Profile
-======
-Postdoctoral Researcher at the University of Notre Dame specializing in Responsible AI. My research integrates interpretability, safety, fairness and robustness in both traditional machine learning and modern large language models, aiming to build transparent and accountable AI systems that advance responsible and trustworthy AI.
+I am a Postdoctoral Research Associate at the Lucy Family Institute for Data & Society at the University of Notre Dame, advised by Prof. Nitesh Chawla. My research studies how to make machine learning and large language models interpretable, fair, and efficient, and how to apply AI agents in clinical settings.
 
 Research Interests
 ======
 My research focuses on the following key areas:
-- **Explainable Artificial Intelligence (XAI)**: Developing principled methods to make AI models more interpretable and transparent
-- **Trustworthy AI**: Advancing explainability, safety, fairness, and robustness in AI systems
-- **Large Language Models and Generative AI**: Investigating the interpretability and reasoning capabilities of modern LLMs
-- **AI Agents for Healthcare and Society**: Building AI systems that promote accessible and equitable healthcare delivery
+- **Interpretability and Fairness in ML and LLMs**: Developing methods to explain model behavior and to audit how reasoning and predictive drivers shape fairness
+- **Efficient Methods for LLM Inference and Explanation**: Reducing the cost of explaining and running large models, from query-efficient attribution to low-bit quantization
+- **Clinical Applications of AI Agents**: Building agent systems that turn medical records into usable clinical data and support care teams
 
 Background
 ======
-I earned my Ph.D. and M.S. in Computer Science from Wayne State University (2015-2022), where my dissertation focused on "Interpretable Machine Learning and Applications" under the supervision of Prof. Dongxiao Zhu. I received my B.S. in Financial Mathematics from Southern University of Science and Technology (SUSTech) in Shenzhen, China (2011-2015).
+I earned my Ph.D. (2022) and M.S. (2021) in Computer Science from Wayne State University, where my dissertation focused on "Interpretable Machine Learning and Applications" under the supervision of Prof. Dongxiao Zhu. I received my B.S. in Financial Mathematics from Southern University of Science and Technology (SUSTech) in Shenzhen, China (2015).
 
-Following my doctorate, I worked as an Applied Scientist at AntGroup Inc. in Shanghai (2022-2023), where I contributed to developing the Ant Model Risk Evaluation system for assessing robustness, fairness, and explainability of machine learning models. I also designed large-scale security solutions for the Alipay ecosystem, including anti-cheating algorithms and risk detection systems serving hundreds of millions of users.
+Following my doctorate, I worked as an Applied Scientist at AntGroup Inc. in Shanghai (2022-2023), where I contributed to components of the Ant Model Risk Evaluation system for assessing robustness, fairness, and explainability of machine learning models, showcased at the 2023 World Artificial Intelligence Conference (WAIC). I also contributed to anti-cheating algorithms, interpretable risk indicators, and malicious-account detection within the Alipay ecosystem.
 
 Current Research Projects
 ======
-I am currently engaged in several cutting-edge research initiatives:
+**AI Agent Systems and Medical Applications**: Developing agent memory and retrieval methods alongside clinical conversational-agent systems for digitized medical records, in collaboration with Hospital Infantil de México Federico Gómez (HIMFG).
 
-**Principled LLM Reasoning Alignment with Explainable AI Techniques**: Utilizing principled and theory-grounded explainable AI methods to align the verbal reasoning of large language models (LLMs), enhancing the fidelity of explanations and mitigating hallucinations.
-
-**AI for Accessible and Equitable Healthcare**: Collaborating with Hospital Infantil de México Federico Gómez (HIMFG) to digitize medical records and integrate Social Determinants of Health (SDoH) data, leveraging agentic AI to promote accessible and equitable healthcare delivery.
-
-Additionally, I collaborate with the IBM Technology Ethics Lab on responsible AI initiatives centered on explainability, fairness, and transparency in modern LLMs.
+**Trustworthy AI in Social Science**: Investigating group disparities beyond outcome measures by examining predictive drivers and contextual moderators.
 
 Recent Updates
 ======
-- **ACL 2026 Paper Accepted**: Our paper "Context Attribution with Multi-Armed Bandit Optimization" has been accepted to the Findings of the Annual Meeting of the Association for Computational Linguistics (ACL 2026), [arXiv:2506.19977](https://arxiv.org/abs/2506.19977).
-- **IJCAI-25 Paper Accepted**: Our paper "Fast Explanations via Policy Gradient-Optimized Explainer" has been accepted to the 34th International Joint Conference on Artificial Intelligence (IJCAI-25)!
+- **IAAI 2027 Paper Accepted (Oral)**: "Digitizing Clinical Insights: An End-to-End OCR and MCP-Enhanced Conversational Agent" will appear at the Innovative Applications of Artificial Intelligence Conference (IAAI 2027) as an oral presentation.
+- **NeurIPS 2026 Paper Accepted**: "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping" will appear at NeurIPS 2026. [Code](https://github.com/pd90506/CMP-Q)
+- **EMNLP 2026 Findings Paper Accepted**: "Does Thinking Help Fairness? Reasoning Tokens Resolve Some Biases but Create More", [arXiv:2609.30768](https://arxiv.org/abs/2609.30768).
+- **ACL 2026 Findings Paper Published**: "Context Attribution with Multi-Armed Bandit Optimization", [ACL Anthology](https://aclanthology.org/2026.findings-acl.565.pdf).
+- **IJCAI-25 Papers**: "Fast Explanations via Policy Gradient-Optimized Explainer" and "Leveraging Artificial Intelligence to Bridge Gaps in Pediatric Oncology Care for Marginalized Spanish-Speaking Communities".
 - **Teaching Excellence**: Received the Striving for Excellence in College and University Teaching Certificate from the University of Notre Dame in 2025.

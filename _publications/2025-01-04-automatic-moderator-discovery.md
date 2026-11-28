@@ -1,16 +1,14 @@
 ---
-title: "Automatic Moderator Discovery via SHAP Interaction Values"
+title: "Beneath the Iceberg: Auditing Disparities from Outcomes to Predictive Drivers and Moderators"
 collection: publications
 category: preprints
 permalink: /publication/2025-01-04-automatic-moderator-discovery
-excerpt: 'This paper presents a novel method for automatically discovering moderator variables using SHAP interaction values.'
-date: 2025-01-04
+excerpt: 'This paper introduces the Outcome–Driver–Moderator (ODM) audit, which decomposes group disparities into predictive drivers and moderators with TreeSHAP interaction values.'
+date: 2026-08-01
+venue: 'Under review at AAAI 2027'
 authors: 'Pan, D., Peng, J., Chawla, N.'
-citation: 'Pan, D., Peng, J., Chawla, N. (2025). &quot;Automatic Moderator Discovery via SHAP Interaction Values.&quot; <i>Under review at the International Conference on Learning Representations (ICLR 2026)</i>.'
+citation: 'Pan, D., Peng, J., Chawla, N. (2026). &quot;Beneath the Iceberg: Auditing Disparities from Outcomes to Predictive Drivers and Moderators.&quot; <i>Under review at AAAI 2027</i>.'
 ---
 
 **Abstract:**
-Identifying moderator variables—factors that influence the relationship between predictors and outcomes—is crucial for understanding complex phenomena in social sciences, healthcare, and many other domains. Traditional approaches to moderator discovery rely heavily on domain expertise and hypothesis-driven analysis. We propose an automated framework for discovering moderator variables using SHAP (SHapley Additive exPlanations) interaction values. Our method leverages the theoretical foundations of cooperative game theory to systematically identify and quantify interaction effects between variables, enabling data-driven discovery of meaningful moderators without requiring extensive prior knowledge. Experiments on diverse datasets demonstrate that our approach effectively uncovers both known and novel moderator relationships, providing interpretable insights into complex multivariate systems.
-
-**Status:** Under review at the International Conference on Learning Representations (ICLR 2026)
-
+Group disparities are systematic differences in consequential outcomes across demographic groups. Outcome-level audits can reveal whether groups differ, but not what drives an observed disparity or when those drivers matter, and they may overlook disparities that leave similar outcomes on the surface. We address these limitations with the Outcome–Driver–Moderator (ODM) audit: one certified model per audit is decomposed with TreeSHAP interaction values, so a group gap splits into per-feature driver shares and each driver's contribution splits into channels whose moderation strength can be ranked and visualized, uncovering the mechanism behind each driver disparity. Across audits of Medicare vaccination and depression, ODM uncovers stable demographic disparities in predictive drivers and moderators typically missed by outcome-level audits.

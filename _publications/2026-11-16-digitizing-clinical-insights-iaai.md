@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2026-11-16-digitizing-clinical-insights-iaai
 excerpt: 'This paper presents an end-to-end framework, developed with HIMFG, that turns handwritten, multilingual paper medical records into provenance-preserving clinical data assets. (Oral; equal contribution)'
 date: 2026-11-16
-venue: 'Proceedings of the Innovative Applications of Artificial Intelligence Conference (IAAI 2027), to appear, Oral'
+venue: 'To appear in Proceedings of the Innovative Applications of Artificial Intelligence Conference (IAAI 2027), Oral'
 authors: 'Hou, S.*, Pan, D.*, García-Martínez, A., Márquez-González, H., Sánchez-Cruz, F., Ye, Y., Chawla, N. (*Equal contribution)'
 citation: 'Hou, S.*, Pan, D.*, García-Martínez, A., Márquez-González, H., Sánchez-Cruz, F., Ye, Y., Chawla, N. (2026). &quot;Digitizing Clinical Insights: An End-to-End OCR and MCP-Enhanced Conversational Agent.&quot; <i>To appear in Proceedings of the Innovative Applications of Artificial Intelligence Conference (IAAI 2027)</i>, Oral.'
 ---

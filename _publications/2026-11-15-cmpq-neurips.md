@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2026-11-15-cmpq-neurips
 excerpt: 'This paper proposes CMPQ, a low-bit post-training quantization method that redirects error compensation away from corrupted input directions.'
 date: 2026-11-15
-venue: 'Advances in Neural Information Processing Systems (NeurIPS 2026), to appear'
+venue: 'To appear in Advances in Neural Information Processing Systems (NeurIPS 2026)'
 authors: 'Pan, D., Khvatskii, G., Huang, X., Li, P., Gao, S., Hua, T., Chawla, N.'
 citation: 'Pan, D., Khvatskii, G., Huang, X., Li, P., Gao, S., Hua, T., Chawla, N. (2026). &quot;CMPQ: Compensatory Quantization via Input-Aware Hessian Damping.&quot; <i>To appear in Advances in Neural Information Processing Systems (NeurIPS 2026)</i>.'
 ---

@@ -3,6 +3,7 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+pdf_link: /files/cv.pdf
 redirect_from:
   - /resume
 ---
@@ -32,7 +33,7 @@ Interpretability and fairness in machine learning and LLMs; efficient methods fo
 ### Peer-Reviewed Publications
 * [P14] Hou, S.\*, **Pan, D.\***, García-Martínez, A., Márquez-González, H., Sánchez-Cruz, F., Ye, Y., Chawla, N. (2026). Digitizing Clinical Insights: An End-to-End OCR and MCP-Enhanced Conversational Agent. *To appear in Proceedings of the Innovative Applications of Artificial Intelligence Conference (IAAI 2027)*, Oral. (\*Equal contribution)
 * [P13] **Pan, D.**, Khvatskii, G., Huang, X., Li, P., Gao, S., Hua, T., Chawla, N. (2026). CMPQ: Compensatory Quantization via Input-Aware Hessian Damping. *To appear in Advances in Neural Information Processing Systems (NeurIPS 2026)*.
-* [P12] **Pan, D.**, Germino, J., Ma, Y., Daly, E., Moniz, N., Hua, T., Chawla, N. (2026). Does Thinking Help Fairness? Reasoning Tokens Resolve Some Biases but Create More. *To appear in Findings of the Association for Computational Linguistics: EMNLP 2026*. [[link]](https://arxiv.org/abs/2609.30768)
+* [P12] **Pan, D.**, Germino, J., Ma, Y., Daly, E., Moniz, N., Hua, T., Chawla, N. (2026). Does Thinking Help Fairness? Reasoning Tokens Resolve Some Biases but Create More. *Findings of the Association for Computational Linguistics: EMNLP 2026*. [[link]](https://aclanthology.org/2026.findings-emnlp.1466.pdf)
 * [P11] **Pan, D.**, Murugesan, K., Hua, T., Moniz, N., Chawla, N. V. (2026). Context Attribution with Multi-Armed Bandit Optimization. *Findings of the Association for Computational Linguistics: ACL 2026*. [[link]](https://aclanthology.org/2026.findings-acl.565.pdf)
 * [P10] Khvatskii, G., Garcia Martinez, A., **Pan, D.**, Belcher, M., Medrano Loera, G., Pineda Pérez, D., Ferrari Munoz-Ledo, J. E., Márquez-González, H., Moniz, N., Chawla, N. V. (2025). Leveraging artificial intelligence to bridge gaps in pediatric oncology care for marginalized Spanish-speaking communities. *Proceedings of the 34th International Joint Conference on Artificial Intelligence (IJCAI 2025)*. [[link]](https://www.ijcai.org/proceedings/2025/1085.pdf)
 * [P9] **Pan, D.**, Moniz, N., Chawla, N. (2025). Fast Explanations via Policy Gradient-Optimized Explainer. *Proceedings of the 34th International Joint Conference on Artificial Intelligence (IJCAI 2025)*. [[link]](https://www.ijcai.org/proceedings/2025/0054.pdf)

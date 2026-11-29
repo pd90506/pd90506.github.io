@@ -7,7 +7,7 @@ excerpt: 'This paper shows that thinking in reasoning language models both resol
 date: 2026-11-01
 venue: 'Findings of the Association for Computational Linguistics: EMNLP 2026'
 authors: 'Pan, D., Germino, J., Ma, Y., Daly, E., Moniz, N., Hua, T., Chawla, N.'
-paperurl: 'https://arxiv.org/abs/2609.30768'
+paperurl: 'https://aclanthology.org/2026.findings-emnlp.1466.pdf'
 citation: 'Pan, D., Germino, J., Ma, Y., Daly, E., Moniz, N., Hua, T., Chawla, N. (2026). &quot;Does Thinking Help Fairness? Reasoning Tokens Resolve Some Biases but Create More.&quot; <i>Findings of the Association for Computational Linguistics: EMNLP 2026</i>.'
 ---
 

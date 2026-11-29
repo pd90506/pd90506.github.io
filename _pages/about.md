@@ -32,7 +32,7 @@ Recent Updates
 ======
 - **IAAI 2027 Paper Accepted (Oral)**: "Digitizing Clinical Insights: An End-to-End OCR and MCP-Enhanced Conversational Agent" will appear at the Innovative Applications of Artificial Intelligence Conference (IAAI 2027) as an oral presentation.
 - **NeurIPS 2026 Paper Accepted**: "CMPQ: Compensatory Quantization via Input-Aware Hessian Damping" will appear at NeurIPS 2026. [Code](https://github.com/pd90506/CMP-Q)
-- **EMNLP 2026 Findings Paper Accepted**: "Does Thinking Help Fairness? Reasoning Tokens Resolve Some Biases but Create More", [arXiv:2609.30768](https://arxiv.org/abs/2609.30768).
+- **EMNLP 2026 Findings Paper Published**: "Does Thinking Help Fairness? Reasoning Tokens Resolve Some Biases but Create More", [ACL Anthology](https://aclanthology.org/2026.findings-emnlp.1466.pdf).
 - **ACL 2026 Findings Paper Published**: "Context Attribution with Multi-Armed Bandit Optimization", [ACL Anthology](https://aclanthology.org/2026.findings-acl.565.pdf).
 - **IJCAI-25 Papers**: "Fast Explanations via Policy Gradient-Optimized Explainer" and "Leveraging Artificial Intelligence to Bridge Gaps in Pediatric Oncology Care for Marginalized Spanish-Speaking Communities".
 - **Teaching Excellence**: Received the Striving for Excellence in College and University Teaching Certificate from the University of Notre Dame in 2025.
